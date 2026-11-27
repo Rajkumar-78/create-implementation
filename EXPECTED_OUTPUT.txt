@@ -1,0 +1,4 @@
+Run: python chunking_demo.py
+The script prints page count, total tokens, counts for fixed 256/32 and 512/50,
+sentence chunks, recursive 512/50, and the sentence-boundary demonstration.
+Counts are calculated from the PDF and are not hardcoded.
